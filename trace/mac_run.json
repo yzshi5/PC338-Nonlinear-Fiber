@@ -1,0 +1,19 @@
+{
+  "task": "PC-000338",
+  "revision": "c8eaa2a1b604f4106a012d66f660644cbb6a8568",
+  "forecast_sha256": "47bdd3e1a0947c3cf294d1307197be337790322cd25a47d3729eca85e57bd6e5",
+  "output_sha256": "de56eb11fad725811dae806a501fa9c8822bc4f8b35ebd0004d64bbf239b0244",
+  "exit_code": 0,
+  "forecast_unchanged": true,
+  "input_sha256": {
+    "check.py": "ddec487d3883cb4ad342040e64d158c3c467814337861dd866972fe206e52688",
+    "records.json": "b752e106f760d80620420ba9a39c65051c2976142fa814c144f8905d68424ff9",
+    "benchmark.json": "64af4db44a6cfc04e2aa1ca086b4e3d52120b00f1894e4e1e2ae30dd66988a9b",
+    "bessel_bounds.json": "f70a2cdc7b61daffab4cea2597f52533e3e1460967f6e15d5af0490dfc7fe49e"
+  },
+  "python": "3.13.5",
+  "started_utc": "2026-12-13T20:54:48.194130+00:00",
+  "ended_utc": "2026-12-13T20:54:48.235155+00:00",
+  "source_record_sha256": "cbf4283b92fa0e83caa8388a08727f9943c866e203669debe535dfeefb92fdd7",
+  "provenance": "Allowlisted fields from the original local run.json. Original forecast and raw checker output matched this repository byte for byte. Self-reported local record, no external attestation."
+}

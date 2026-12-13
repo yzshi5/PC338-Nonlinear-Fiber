@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": -18306, "objective": -18306, "improves_record": true, "forecast_ppb_intervals": [[11045437, 11045437], [3433516, 3433516], [1255273, 1255273], [500202, 500202], [212781, 212781]], "message": "Maximum excess Brier loss over the paired resolutions of the pooled replay."}

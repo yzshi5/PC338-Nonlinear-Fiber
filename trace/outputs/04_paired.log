@@ -1,0 +1,156 @@
+cached 10_0000_24576_256_0.25.csv PASS
+cached 10_0008_24576_256_0.25.csv PASS
+cached 10_0009_24576_256_0.25.csv PASS
+cached 10_0010_24576_256_0.25.csv PASS
+cached 10_0011_24576_256_0.25.csv PASS
+cached 10_0012_24576_256_0.25.csv PASS
+cached 10_0013_24576_256_0.25.csv PASS
+cached 10_0014_24576_256_0.25.csv PASS
+cached 10_0015_24576_256_0.25.csv PASS
+cached 10_0016_24576_256_0.25.csv PASS
+cached 10_0017_24576_256_0.25.csv PASS
+cached 10_0007_24576_256_0.25.csv PASS
+cached 10_0018_24576_256_0.25.csv PASS
+cached 10_0019_24576_256_0.25.csv PASS
+cached 10_0001_24576_256_0.25.csv RETRY
+cached 10_0004_24576_256_0.25.csv PASS
+cached 10_0020_24576_256_0.25.csv PASS
+cached 10_0003_24576_256_0.25.csv PASS
+cached 10_0002_24576_256_0.25.csv PASS
+cached 10_0006_24576_256_0.25.csv PASS
+cached 10_0022_24576_256_0.25.csv PASS
+cached 10_0021_24576_256_0.25.csv PASS
+cached 10_0023_24576_256_0.25.csv PASS
+cached 10_0005_24576_256_0.25.csv PASS
+10_0001_24576_512_0.25.csv mass_drift=2.3e-05 H_drift=0.00017 time=38.3 PASS
+dev 24 of 24 elapsed 38.37
+20_0006_24576_256_0.25.csv mass_drift=4.3e-05 H_drift=0.00045 time=18.7 PASS
+20_0003_24576_256_0.25.csv mass_drift=1.2e-05 H_drift=0.00012 time=23.0 PASS
+20_0001_24576_256_0.25.csv mass_drift=0.00012 H_drift=0.0014 time=25.7 PASS
+20_0007_24576_256_0.25.csv mass_drift=1.3e-05 H_drift=0.00012 time=26.3 PASS
+20_0002_24576_256_0.25.csv mass_drift=4.9e-05 H_drift=0.00051 time=29.2 PASS
+20_0005_24576_256_0.25.csv mass_drift=7e-05 H_drift=0.00074 time=29.7 PASS
+20_0000_24576_256_0.25.csv mass_drift=1.3e-05 H_drift=0.00012 time=30.7 PASS
+20_0004_24576_256_0.25.csv mass_drift=3.3e-05 H_drift=0.00031 time=31.6 PASS
+20_0008_24576_256_0.25.csv mass_drift=0.00015 H_drift=0.0013 time=17.4 PASS
+20_0009_24576_256_0.25.csv mass_drift=4.5e-05 H_drift=0.00049 time=22.6 PASS
+20_0010_24576_256_0.25.csv mass_drift=1.5e-05 H_drift=0.00015 time=26.4 PASS
+20_0016_24576_256_0.25.csv mass_drift=2.9e-05 H_drift=0.00031 time=17.4 PASS
+20_0011_24576_256_0.25.csv mass_drift=1.2e-05 H_drift=0.00012 time=27.8 PASS
+20_0015_24576_256_0.25.csv mass_drift=1.4e-05 H_drift=0.00014 time=26.4 PASS
+20_0012_24576_256_0.25.csv mass_drift=7.2e-05 H_drift=0.00072 time=29.1 PASS
+20_0013_24576_256_0.25.csv mass_drift=7e-06 H_drift=6.3e-05 time=29.6 PASS
+20_0014_24576_256_0.25.csv mass_drift=7.1e-06 H_drift=6.5e-05 time=28.8 PASS
+20_0019_24576_256_0.25.csv mass_drift=8.7e-06 H_drift=8.1e-05 time=17.6 PASS
+20_0017_24576_256_0.25.csv mass_drift=3.6e-05 H_drift=0.00037 time=28.0 PASS
+20_0018_24576_256_0.25.csv mass_drift=5.2e-05 H_drift=0.00056 time=29.1 PASS
+20_0020_24576_256_0.25.csv mass_drift=2.6e-05 H_drift=0.00026 time=28.7 PASS
+20_0023_24576_256_0.25.csv mass_drift=0.00025 H_drift=0.0021 time=26.8 PASS
+20_0021_24576_256_0.25.csv mass_drift=7.4e-06 H_drift=6.7e-05 time=28.3 PASS
+20_0024_24576_256_0.25.csv mass_drift=2.2e-05 H_drift=0.00024 time=27.2 PASS
+20_0022_24576_256_0.25.csv mass_drift=4.6e-05 H_drift=0.00048 time=28.8 PASS
+20_0026_24576_256_0.25.csv mass_drift=5e-06 H_drift=4.2e-05 time=21.3 PASS
+20_0025_24576_256_0.25.csv mass_drift=1.1e-05 H_drift=0.0001 time=28.3 PASS
+20_0027_24576_256_0.25.csv mass_drift=5.5e-05 H_drift=0.00046 time=29.5 PASS
+20_0030_24576_256_0.25.csv mass_drift=9.8e-05 H_drift=0.0011 time=25.0 PASS
+20_0028_24576_256_0.25.csv mass_drift=3.6e-05 H_drift=0.00038 time=28.6 PASS
+20_0033_24576_256_0.25.csv mass_drift=3.3e-05 H_drift=0.00035 time=17.7 PASS
+20_0029_24576_256_0.25.csv mass_drift=1.2e-05 H_drift=0.00012 time=26.9 PASS
+20_0031_24576_256_0.25.csv mass_drift=1.8e-05 H_drift=0.00018 time=27.2 PASS
+20_0032_24576_256_0.25.csv mass_drift=2.3e-05 H_drift=0.00024 time=29.4 PASS
+20_0034_24576_256_0.25.csv mass_drift=6.8e-05 H_drift=0.00057 time=28.7 PASS
+20_0038_24576_256_0.25.csv mass_drift=1.2e-05 H_drift=0.00012 time=17.8 PASS
+20_0036_24576_256_0.25.csv mass_drift=2.7e-05 H_drift=0.0003 time=23.8 PASS
+20_0035_24576_256_0.25.csv mass_drift=2.4e-05 H_drift=0.00024 time=30.0 PASS
+20_0037_24576_256_0.25.csv mass_drift=1.1e-05 H_drift=0.0001 time=29.5 PASS
+20_0040_24576_256_0.25.csv mass_drift=4.6e-06 H_drift=3.7e-05 time=28.2 PASS
+20_0039_24576_256_0.25.csv mass_drift=7.9e-05 H_drift=0.00073 time=29.6 PASS
+20_0041_24576_256_0.25.csv mass_drift=6.2e-05 H_drift=0.00066 time=29.9 PASS
+20_0043_24576_256_0.25.csv mass_drift=0.0002 H_drift=0.0013 time=17.6 PASS
+20_0042_24576_256_0.25.csv mass_drift=2.8e-05 H_drift=0.00032 time=21.1 PASS
+20_0044_24576_256_0.25.csv mass_drift=3.8e-05 H_drift=0.00042 time=26.4 PASS
+20_0050_24576_256_0.25.csv mass_drift=2.7e-05 H_drift=0.00028 time=17.5 PASS
+20_0046_24576_256_0.25.csv mass_drift=2e-05 H_drift=0.0002 time=27.8 PASS
+20_0045_24576_256_0.25.csv mass_drift=1.1e-05 H_drift=0.0001 time=28.9 PASS
+20_0048_24576_256_0.25.csv mass_drift=1.2e-05 H_drift=0.00012 time=27.7 PASS
+20_0047_24576_256_0.25.csv mass_drift=2.7e-05 H_drift=0.00029 time=29.9 PASS
+20_0051_24576_256_0.25.csv mass_drift=5.1e-05 H_drift=0.00056 time=25.6 PASS
+20_0049_24576_256_0.25.csv mass_drift=1.5e-05 H_drift=0.00015 time=28.8 PASS
+20_0052_24576_256_0.25.csv mass_drift=1.7e-05 H_drift=0.00016 time=23.0 PASS
+20_0057_24576_256_0.25.csv mass_drift=3.6e-05 H_drift=0.00038 time=18.2 PASS
+20_0053_24576_256_0.25.csv mass_drift=8.8e-05 H_drift=0.00046 time=28.1 PASS
+20_0054_24576_256_0.25.csv mass_drift=1.7e-05 H_drift=0.00016 time=28.1 PASS
+20_0056_24576_256_0.25.csv mass_drift=3.9e-05 H_drift=0.00033 time=27.7 PASS
+20_0055_24576_256_0.25.csv mass_drift=1.8e-05 H_drift=0.00018 time=28.7 PASS
+20_0058_24576_256_0.25.csv mass_drift=6.5e-05 H_drift=0.00062 time=25.6 PASS
+20_0059_24576_256_0.25.csv mass_drift=7e-05 H_drift=0.00069 time=28.1 PASS
+20_0060_24576_256_0.25.csv mass_drift=1e-05 H_drift=9.9e-05 time=22.1 PASS
+20_0061_24576_256_0.25.csv mass_drift=1.5e-05 H_drift=0.00015 time=18.9 PASS
+20_0062_24576_256_0.25.csv mass_drift=4.8e-05 H_drift=0.00055 time=21.4 PASS
+20_0063_24576_256_0.25.csv mass_drift=1.9e-05 H_drift=0.00019 time=19.0 PASS
+standard 64 of 64 elapsed 215.85
+20_0003_32768_384_0.25.csv mass_drift=2.3e-06 H_drift=2.8e-05 time=46.1 PASS
+20_0001_32768_384_0.25.csv mass_drift=2.4e-05 H_drift=0.00042 time=53.6 PASS
+20_0002_32768_384_0.25.csv mass_drift=9.4e-06 H_drift=0.00015 time=55.9 PASS
+20_0005_32768_384_0.25.csv mass_drift=1.2e-05 H_drift=0.00019 time=56.1 PASS
+20_0007_32768_384_0.25.csv mass_drift=2.1e-06 H_drift=2.3e-05 time=59.0 PASS
+20_0004_32768_384_0.25.csv mass_drift=6e-06 H_drift=8.8e-05 time=60.4 PASS
+20_0006_32768_384_0.25.csv mass_drift=7.3e-06 H_drift=0.0001 time=61.2 PASS
+20_0000_32768_384_0.25.csv mass_drift=2.3e-06 H_drift=2.6e-05 time=61.9 PASS
+20_0008_32768_384_0.25.csv mass_drift=2.4e-05 H_drift=0.00041 time=36.7 PASS
+20_0010_32768_384_0.25.csv mass_drift=3.2e-06 H_drift=3.7e-05 time=49.3 PASS
+20_0009_32768_384_0.25.csv mass_drift=8.9e-06 H_drift=0.00013 time=63.9 PASS
+20_0011_32768_384_0.25.csv mass_drift=2.1e-06 H_drift=2.5e-05 time=61.5 PASS
+20_0013_32768_384_0.25.csv mass_drift=1.3e-06 H_drift=1.4e-05 time=61.2 PASS
+20_0014_32768_384_0.25.csv mass_drift=1.6e-06 H_drift=1.7e-05 time=61.0 PASS
+20_0015_32768_384_0.25.csv mass_drift=2.8e-06 H_drift=3.4e-05 time=61.4 PASS
+20_0012_32768_384_0.25.csv mass_drift=1.3e-05 H_drift=0.00022 time=64.6 PASS
+20_0016_32768_384_0.25.csv mass_drift=5.3e-06 H_drift=7.5e-05 time=56.5 PASS
+20_0017_32768_384_0.25.csv mass_drift=6.4e-06 H_drift=9.1e-05 time=60.2 PASS
+20_0023_32768_384_0.25.csv mass_drift=3.7e-05 H_drift=0.00067 time=48.1 PASS
+20_0018_32768_384_0.25.csv mass_drift=9.9e-06 H_drift=0.00015 time=59.4 PASS
+20_0019_32768_384_0.25.csv mass_drift=2e-06 H_drift=2.4e-05 time=62.1 PASS
+20_0020_32768_384_0.25.csv mass_drift=5e-06 H_drift=6.4e-05 time=62.0 PASS
+20_0021_32768_384_0.25.csv mass_drift=1.4e-06 H_drift=1.4e-05 time=65.9 PASS
+20_0022_32768_384_0.25.csv mass_drift=8.1e-06 H_drift=0.00013 time=66.1 PASS
+20_0024_32768_384_0.25.csv mass_drift=4e-06 H_drift=5.3e-05 time=61.9 PASS
+20_0026_32768_384_0.25.csv mass_drift=9.2e-07 H_drift=8.5e-06 time=36.7 PASS
+20_0027_32768_384_0.25.csv mass_drift=8.1e-06 H_drift=0.00011 time=43.1 PASS
+20_0025_32768_384_0.25.csv mass_drift=2.1e-06 H_drift=2.3e-05 time=61.2 PASS
+20_0028_32768_384_0.25.csv mass_drift=6e-06 H_drift=8.4e-05 time=60.8 PASS
+20_0033_32768_384_0.25.csv mass_drift=6.1e-06 H_drift=8.5e-05 time=36.5 PASS
+20_0029_32768_384_0.25.csv mass_drift=2.9e-06 H_drift=3.8e-05 time=62.6 PASS
+20_0030_32768_384_0.25.csv mass_drift=1.9e-05 H_drift=0.00032 time=63.2 PASS
+20_0031_32768_384_0.25.csv mass_drift=3.5e-06 H_drift=4.2e-05 time=63.2 PASS
+20_0032_32768_384_0.25.csv mass_drift=3.9e-06 H_drift=5.2e-05 time=68.4 PASS
+20_0035_32768_384_0.25.csv mass_drift=4.8e-06 H_drift=6.1e-05 time=47.5 PASS
+20_0034_32768_384_0.25.csv mass_drift=1.3e-05 H_drift=0.0002 time=60.2 PASS
+20_0037_32768_384_0.25.csv mass_drift=2e-06 H_drift=2.4e-05 time=40.8 PASS
+20_0036_32768_384_0.25.csv mass_drift=4.8e-06 H_drift=6.6e-05 time=62.5 PASS
+20_0040_32768_384_0.25.csv mass_drift=7.2e-07 H_drift=6.4e-06 time=54.4 PASS
+20_0038_32768_384_0.25.csv mass_drift=2.3e-06 H_drift=2.8e-05 time=62.4 PASS
+20_0041_32768_384_0.25.csv mass_drift=1.2e-05 H_drift=0.00019 time=39.3 PASS
+20_0039_32768_384_0.25.csv mass_drift=1.5e-05 H_drift=0.00025 time=61.0 PASS
+20_0042_32768_384_0.25.csv mass_drift=4.4e-06 H_drift=6.5e-05 time=60.1 PASS
+20_0044_32768_384_0.25.csv mass_drift=6.1e-06 H_drift=8.9e-05 time=50.6 PASS
+20_0043_32768_384_0.25.csv mass_drift=3.4e-05 H_drift=0.00064 time=56.8 PASS
+20_0048_32768_384_0.25.csv mass_drift=2.3e-06 H_drift=2.6e-05 time=36.2 PASS
+20_0045_32768_384_0.25.csv mass_drift=1.9e-06 H_drift=2.3e-05 time=62.2 PASS
+20_0046_32768_384_0.25.csv mass_drift=3.9e-06 H_drift=5.3e-05 time=63.1 PASS
+20_0047_32768_384_0.25.csv mass_drift=4.4e-06 H_drift=6.1e-05 time=62.5 PASS
+20_0049_32768_384_0.25.csv mass_drift=3.7e-06 H_drift=4.8e-05 time=62.4 PASS
+20_0052_32768_384_0.25.csv mass_drift=3.3e-06 H_drift=3.9e-05 time=44.1 PASS
+20_0053_32768_384_0.25.csv mass_drift=1.5e-05 H_drift=0.00022 time=39.6 PASS
+20_0050_32768_384_0.25.csv mass_drift=4.6e-06 H_drift=6.1e-05 time=57.6 PASS
+20_0051_32768_384_0.25.csv mass_drift=8.5e-06 H_drift=0.00013 time=61.6 PASS
+20_0058_32768_384_0.25.csv mass_drift=1.4e-05 H_drift=0.00022 time=36.4 PASS
+20_0054_32768_384_0.25.csv mass_drift=3e-06 H_drift=3.9e-05 time=60.1 PASS
+20_0055_32768_384_0.25.csv mass_drift=3.3e-06 H_drift=4.2e-05 time=58.6 PASS
+20_0057_32768_384_0.25.csv mass_drift=6.3e-06 H_drift=0.0001 time=56.5 PASS
+20_0056_32768_384_0.25.csv mass_drift=7.3e-06 H_drift=0.00011 time=62.8 PASS
+20_0059_32768_384_0.25.csv mass_drift=1.6e-05 H_drift=0.00028 time=55.8 PASS
+20_0060_32768_384_0.25.csv mass_drift=2.3e-06 H_drift=2.7e-05 time=52.8 PASS
+20_0062_32768_384_0.25.csv mass_drift=8.4e-06 H_drift=0.00013 time=36.0 PASS
+20_0061_32768_384_0.25.csv mass_drift=2.4e-06 H_drift=3.1e-05 time=55.7 PASS
+20_0063_32768_384_0.25.csv mass_drift=3.3e-06 H_drift=4e-05 time=47.3 PASS
+fine 64 of 64 elapsed 472.55

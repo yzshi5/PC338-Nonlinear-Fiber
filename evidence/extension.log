@@ -1,0 +1,17 @@
+20_0006_40960_512_0.25.csv mass_drift=1.9e-06 H_drift=3e-05 time=76.3 PASS
+20_0004_40960_512_0.25.csv mass_drift=1.7e-06 H_drift=2.8e-05 time=103.1 PASS
+20_0007_40960_512_0.25.csv mass_drift=6e-07 H_drift=6.9e-06 time=107.6 PASS
+20_0005_40960_512_0.25.csv mass_drift=3.1e-06 H_drift=5.8e-05 time=109.7 PASS
+20_0002_40960_512_0.25.csv mass_drift=2.5e-06 H_drift=4.3e-05 time=110.8 PASS
+20_0003_40960_512_0.25.csv mass_drift=6.3e-07 H_drift=8.5e-06 time=114.9 PASS
+20_0001_40960_512_0.25.csv mass_drift=5.3e-06 H_drift=0.00011 time=118.3 PASS
+20_0000_40960_512_0.25.csv mass_drift=6.8e-07 H_drift=8e-06 time=122.4 PASS
+20_0008_40960_512_0.25.csv mass_drift=6.6e-06 H_drift=0.00014 time=74.7 PASS
+20_0010_40960_512_0.25.csv mass_drift=8.6e-07 H_drift=1.2e-05 time=80.5 PASS
+20_0012_40960_512_0.25.csv mass_drift=3.4e-06 H_drift=6.5e-05 time=90.3 PASS
+20_0013_40960_512_0.25.csv mass_drift=3.6e-07 H_drift=4.1e-06 time=94.5 PASS
+20_0009_40960_512_0.25.csv mass_drift=2.4e-06 H_drift=4e-05 time=108.0 PASS
+20_0011_40960_512_0.25.csv mass_drift=6e-07 H_drift=7.7e-06 time=109.7 PASS
+20_0014_40960_512_0.25.csv mass_drift=3.8e-07 H_drift=4.3e-06 time=112.7 PASS
+20_0015_40960_512_0.25.csv mass_drift=8e-07 H_drift=1e-05 time=110.6 PASS
+extension 16 of 16 pass, elapsed 233.03
